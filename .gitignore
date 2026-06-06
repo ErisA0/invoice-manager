@@ -1,0 +1,14 @@
+*.db
+*.db-shm
+*.db-wal
+*.vsidx
+*.dll
+*.cache
+*.log
+.vs/
+node_modules/
+dist/
+bin/
+obj/
+.env
+.DS_Store
